@@ -1,0 +1,8 @@
+streamlit>=1.40
+groq
+fastembed
+numpy
+pypdf
+python-docx
+requests
+beautifulsoup4
